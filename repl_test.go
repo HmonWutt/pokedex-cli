@@ -27,7 +27,7 @@ func TestCleanInput(t *testing.T) {
 		},
 		{
 			input:    "oh, oh, oh, I love you more than I can say",
-			expected: []string{"oh,", "oh,", "oh,", "I", "love", "you", "more", "than", "I", "can", "say"},
+			expected: []string{"oh,", "oh,", "oh,", "i", "love", "you", "more", "than", "i", "can", "say"},
 		},
 	}
 	for _, c := range cases {
